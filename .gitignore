@@ -1,0 +1,4 @@
+# Local generation tools and caches (not part of the deliverable)
+.arena/
+.venv/
+__pycache__/
